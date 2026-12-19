@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardio Isles: Fitness-Spiel für Laufband, Bike und Crosstrainer</title>
+<meta name="description" content="Cardio Isles macht aus dem Training auf Crosstrainer, Bike, Laufband, Rudergerät oder Stepper ein Inselabenteuer. Die iPhone-App liest dein Fitnessgerät per Bluetooth, die Apple Watch misst den Puls und zeichnet draussen Lauf, Spaziergang, Wanderung und Radfahrt auf. Kein Abo, kein Konto, keine Werbung.">
+
+<meta property="og:type" content="website">
+<meta property="og:title" content="Cardio Isles: Fitness-Spiel für Laufband, Bike und Crosstrainer">
+<meta property="og:description" content="Jeder Meter auf deinem Fitnessgerät bringt eine kleine Figur über Nebelinseln voran. Für iPhone und Apple Watch.">
+<meta property="og:url" content="https://cardioisles.tekneio.com/de/">
+<meta property="og:locale" content="de_CH">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="Cardio Isles">
+<meta name="twitter:description" content="Fitness-Spiel für Crosstrainer, Bike, Laufband, Rudergerät und Stepper. iPhone und Apple Watch.">
+
+<link rel="icon" type="image/png" sizes="64x64" href="../icon-64.png">
+<link rel="apple-touch-icon" sizes="180x180" href="../icon-180.png">
+<meta name="theme-color" content="#0a3a49">
+<link rel="canonical" href="https://cardioisles.tekneio.com/de/">
+<link rel="alternate" hreflang="de" href="https://cardioisles.tekneio.com/de/">
+<link rel="alternate" hreflang="en" href="https://cardioisles.tekneio.com/">
+<link rel="alternate" hreflang="x-default" href="https://cardioisles.tekneio.com/">
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "MobileApplication",
+  "name": "Cardio Isles",
+  "operatingSystem": "iOS 18, watchOS 11",
+  "applicationCategory": "HealthApplication",
+  "description": "Macht aus dem Training auf Crosstrainer, Bike, Laufband, Rudergerät oder Stepper ein Inselabenteuer. Liest das Fitnessgerät per Bluetooth. Kein Abo, kein Konto, keine Werbung.",
+  "image": "https://cardioisles.tekneio.com/icon.png",
+  "url": "https://cardioisles.tekneio.com/de/",
+  "inLanguage": ["de", "en", "fr", "es", "it", "el", "pt-BR", "ru", "zh-Hans", "zh-Hant"],
+  "author": { "@type": "Organization", "name": "TEKNEIO", "url": "https://tekneio.com/" }
+}
+</script>
+<style>
+/* Cardio Isles, Dezember 2026: «Der Weg». Die Seite geht denselben Weg wie die Figur: Start, Truhe, Wahrzeichen, Brücke.
+   Geräte sind fertige Bilder (Aufnahme und Apples Rahmen in einer Datei).
+   Lizenz: das Bild nur skalieren, nicht beschneiden, nicht maskieren, nichts darüberlegen, kein Filter ausser drop-shadow. */
+:root {
+  --tief: #072a35;
+  --meer: #0a3a49;
+  --lagune: #1c7c8c;
+  --nebel: #eef5f6;
+  --dunst: #a9c6cb;
+  --sand: #f2dca6;
+  --hair: rgba(238, 245, 246, .16);
+
+  --display: ui-rounded, "SF Pro Rounded", "Arial Rounded MT Bold", "Hiragino Maru Gothic ProN", system-ui, sans-serif;
+  --text: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+  --margin: 64px;
+  --rail: 56px;
+}
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html { background: var(--tief); -webkit-text-size-adjust: 100%; scroll-padding-top: 72px; }
+body { font-family: var(--text); color: var(--nebel); background: var(--tief); -webkit-font-smoothing: antialiased; font-size: 18px; line-height: 1.55; }
+img { display: block; max-width: 100%; height: auto; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid #fff; outline-offset: 3px; border-radius: 6px; }
+.wrap { width: min(1232px, 100% - 2 * var(--margin)); margin-inline: auto; }
+h1, h2, h3, .way, .brand span, .fbrand strong, .dl dt { font-family: var(--display); font-weight: 700; font-synthesis: none; }
+h1 { font-size: clamp(40px, 4.8vw, 68px); line-height: 1.02; letter-spacing: -.012em; text-wrap: balance; }
+h2 { font-size: clamp(31px, 3.5vw, 48px); line-height: 1.06; letter-spacing: -.008em; text-wrap: balance; max-width: 14em; }
+h3 { font-size: 22px; line-height: 1.2; }
+p { color: var(--dunst); max-width: 33em; text-wrap: pretty; }
+p strong { color: var(--nebel); font-weight: 600; }
+.shadow { filter: drop-shadow(0 30px 44px rgba(0, 0, 0, .45)); }
+
+/* ---------- Kopfleiste ---------- */
+.bar { position: sticky; top: 0; z-index: 20; height: 64px; margin-bottom: -64px; display: flex; align-items: center;
+  background: color-mix(in srgb, var(--meer) 86%, transparent); -webkit-backdrop-filter: blur(14px); backdrop-filter: blur(14px); }
+.bar-in { display: flex; align-items: center; gap: 14px; }
+.brand { display: flex; align-items: center; gap: 10px; text-decoration: none; }
+.brand img { width: 32px; height: 32px; border-radius: 8px; }
+.brand span { font-size: 21px; line-height: 1; white-space: nowrap; }
+.bar-end { margin-left: auto; display: flex; align-items: center; gap: 10px; }
+.soon { white-space: nowrap; padding: 6px 14px; border: 1.5px solid var(--sand); border-radius: 999px; color: var(--sand); font-weight: 600; font-size: 14px; }
+.soon-s { display: none; }
+.skip { position: absolute; left: 12px; top: -60px; z-index: 50; background: var(--nebel); color: var(--tief); padding: 10px 14px; border-radius: 8px; font-weight: 600; text-decoration: none; }
+.skip:focus { top: 12px; }
+.vh { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+#lang-toggle { font-size: 14px; font-weight: 600; color: var(--nebel); text-decoration: none; border: 1px solid rgba(238, 245, 246, .3); border-radius: 999px; padding: 6px 14px; white-space: nowrap; }
+#lang-toggle:hover { background: rgba(238, 245, 246, .1); }
+#lang-toggle.is-hint { background: var(--nebel); color: var(--tief); border-color: var(--nebel); }
+
+/* ---------- Hero: die Insel im Nebel ---------- */
+.hero { position: relative; overflow: hidden; padding-top: 64px;
+  background: radial-gradient(64% 46% at 50% 76%, var(--lagune) 0%, rgba(28, 124, 140, 0) 72%), linear-gradient(180deg, var(--meer) 0%, var(--tief) 100%); }
+.hero-top { position: relative; z-index: 3; display: grid; grid-template-columns: 7fr 5fr; gap: 64px; align-items: end; padding-top: 56px; }
+.sub { font-size: 19px; color: #c9dde0; }
+.note { margin-top: 18px; font-size: 16px; line-height: 1.45; }
+.flags-m { display: flex; flex-wrap: wrap; margin-top: 16px; gap: 6px 8px; align-items: center; font-size: 13px; color: var(--dunst); }
+.flags { display: flex; gap: 4px; align-items: center; }
+.flags img { width: 18px; height: 12px; border-radius: 2px; }
+.scene { position: relative; z-index: 2; display: flex; justify-content: center; margin-top: 56px; padding-bottom: 96px; }
+.scene img { width: min(920px, 100%); }
+/* Nebelbänke: liegen hinter dem Gerät, nie darüber */
+.fog { position: absolute; z-index: 1; bottom: -4vw; width: 46vw; min-width: 300px; pointer-events: none; }
+.fog-l { left: -7vw; }
+.fog-r { right: -7vw; transform: scaleX(-1); }
+@media (prefers-reduced-motion: no-preference) {
+  .fog-l { animation: part-l 2.6s cubic-bezier(.2, .7, .2, 1) .2s both; }
+  .fog-r { animation: part-r 2.6s cubic-bezier(.2, .7, .2, 1) .2s both; }
+}
+@keyframes part-l { from { translate: 9vw 0; } to { translate: 0 0; } }
+@keyframes part-r { from { translate: -9vw 0; } to { translate: 0 0; } }
+
+/* ---------- Der Weg: vier Wegpunkte an einer gestrichelten Linie ---------- */
+.trail { padding-block: 72px 56px; }
+.trail .wrap { position: relative; }
+.trail .wrap::before { content: ""; position: absolute; left: 8px; top: 0; bottom: 0; width: 4px; border-radius: 2px;
+  background: repeating-linear-gradient(180deg, var(--sand) 0 12px, transparent 12px 26px);
+  -webkit-mask-image: linear-gradient(180deg, transparent 0, #000 110px, #000 calc(100% - 200px), transparent 100%);
+  mask-image: linear-gradient(180deg, transparent 0, #000 110px, #000 calc(100% - 200px), transparent 100%); opacity: .7; }
+.stop { display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 64px; align-items: center; padding: 64px 0 64px var(--rail); }
+.way { position: relative; font-size: 21px; line-height: 1; color: var(--sand); max-width: none; }
+.way::before { content: ""; position: absolute; left: calc(var(--rail) * -1); top: 50%; width: 20px; height: 20px; margin-top: -10px; border-radius: 50%;
+  background: var(--sand); box-shadow: 0 0 0 6px var(--tief), 0 0 0 7.5px rgba(242, 220, 166, .45); }
+.stop h2 { margin-top: 16px; }
+.stop h2 + p { margin-top: 20px; }
+.stop p + p { margin-top: 14px; }
+.stop-vis { display: flex; justify-content: center; align-items: flex-end; gap: 28px; }
+.stop:nth-of-type(even) .stop-vis { justify-content: flex-start; }
+.stop-vis .phone { width: 290px; flex: none; }
+.stop-vis .watch { width: 150px; flex: none; margin-bottom: 36px; }
+
+/* ---------- Geräte ---------- */
+.gear { background: var(--meer); padding-block: 112px; }
+.gear-grid { margin-top: 40px; display: grid; grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); gap: 64px; }
+.gear-grid p + p { margin-top: 14px; }
+.std h3 { color: var(--nebel); }
+.std ul { list-style: none; margin-top: 14px; border-top: 1px solid var(--hair); }
+.std li { padding: 12px 0; border-bottom: 1px solid var(--hair); color: var(--dunst); }
+.std li strong { color: var(--nebel); font-weight: 600; }
+.help, .out { margin-top: 48px; padding-top: 28px; border-top: 1px solid var(--hair); max-width: 44em; }
+.out h3 { color: var(--nebel); }
+.out p { margin-top: 14px; }
+
+/* ---------- Fakten und Schluss ---------- */
+.facts { padding-block: 112px; }
+.dl { margin-top: 40px; max-width: 1040px; display: grid; grid-template-columns: 3fr 9fr; border-top: 1px solid var(--hair); }
+.dl dt, .dl dd { padding: 24px 0; border-bottom: 1px solid var(--hair); }
+.dl dt { font-size: 21px; line-height: 1.25; padding-right: 24px; }
+.dl dd { color: var(--dunst); }
+.dl dd a, .end a.txt { color: var(--nebel); text-underline-offset: 3px; }
+.end { margin-top: 88px; display: flex; align-items: flex-end; justify-content: space-between; gap: 32px; flex-wrap: wrap; }
+.end p { margin-top: 16px; }
+.btns { display: flex; gap: 12px; flex-wrap: wrap; }
+.btn { display: inline-block; padding: 12px 22px; border-radius: 999px; font-weight: 600; font-size: 16px; text-decoration: none; white-space: nowrap; }
+.btn-1 { background: var(--sand); color: #2a2208; }
+.btn-1:hover { background: #f7e7bf; }
+.btn-2 { border: 1.5px solid rgba(238, 245, 246, .4); }
+.btn-2:hover { background: rgba(238, 245, 246, .1); }
+
+/* ---------- Fussleiste ---------- */
+footer { background: #05212a; padding-block: 72px 56px; font-size: 14px; }
+.fgrid { display: grid; grid-template-columns: 2fr 1fr 1fr 1.4fr; gap: 40px; }
+.fbrand { display: flex; align-items: center; gap: 12px; margin-bottom: 14px; }
+.fbrand img { width: 40px; height: 40px; border-radius: 10px; }
+.fbrand strong { font-size: 20px; line-height: 1; }
+footer h3 { font-family: var(--text); font-size: 14px; font-weight: 600; margin-bottom: 10px; }
+footer ul { list-style: none; display: grid; gap: 6px; }
+footer ul a { color: var(--dunst); text-decoration: none; }
+footer ul a:hover { color: var(--nebel); text-decoration: underline; text-underline-offset: 3px; }
+footer p { font-size: 14px; }
+.fbase { margin-top: 48px; padding-top: 24px; border-top: 1px solid var(--hair); }
+.fbase p, .ftm { font-size: 13px; }
+.ftm { margin-top: 14px; max-width: none; }
+
+/* ---------- Mittlere Breiten ---------- */
+@media (max-width: 1100px) {
+  :root { --margin: 40px; }
+  .hero-top { gap: 40px; }
+  .stop, .gear-grid { gap: 40px; }
+  .stop-vis .phone { width: 250px; }
+  .stop-vis .watch { width: 128px; }
+}
+
+/* ---------- Handy ---------- */
+@media (max-width: 760px) {
+  :root { --margin: 20px; --rail: 30px; }
+  body { font-size: 16px; }
+  .bar { height: 56px; margin-bottom: -56px; }
+  .brand img { width: 28px; height: 28px; border-radius: 7px; }
+  .brand span { font-size: 18px; }
+  .soon, #lang-toggle { font-size: 13px; padding: 5px 12px; }
+  .hero { padding-top: 56px; }
+  .hero-top { grid-template-columns: 1fr; gap: 18px; padding-top: 40px; }
+  .sub { font-size: 17px; }
+  .scene { margin-top: 36px; padding-bottom: 64px; }
+  .fog { width: 70vw; bottom: -8vw; }
+  .fog-l { left: -22vw; } .fog-r { right: -22vw; }
+  .trail { padding-block: 40px 24px; }
+  .trail .wrap::before { left: 2px; width: 3px; }
+  .way { font-size: 18px; }
+  .way::before { width: 14px; height: 14px; margin-top: -7px; left: calc(var(--rail) * -1 - 3.5px); box-shadow: 0 0 0 5px var(--tief), 0 0 0 6px rgba(242, 220, 166, .45); }
+  .stop { grid-template-columns: 1fr; gap: 36px; padding-block: 44px; }
+  .stop-vis, .stop:nth-of-type(even) .stop-vis { justify-content: center; gap: 18px; }
+  .stop-vis .phone { width: 220px; }
+  .stop-vis .watch { width: 104px; margin-bottom: 24px; }
+  .gear, .facts { padding-block: 72px; }
+  .gear-grid { grid-template-columns: 1fr; margin-top: 28px; }
+  .help, .out { margin-top: 36px; }
+  .dl { grid-template-columns: 1fr; margin-top: 28px; }
+  .dl dt { border-bottom: 0; padding-bottom: 6px; }
+  .dl dd { padding-top: 0; }
+  .end { margin-top: 56px; }
+  .fgrid { grid-template-columns: 1fr 1fr; gap: 32px; }
+  .fgrid > div:first-child { grid-column: 1 / -1; }
+}
+@media (max-width: 420px) {
+  .soon-l { display: none; } .soon-s { display: inline; }
+  .stop-vis .phone { width: 196px; }
+  .stop-vis .watch { width: 92px; }
+}
+@media (max-width: 350px) {
+  .brand span { display: none; }
+}
+</style>
+</head>
+<body>
+<a class="skip" href="#inhalt" data-key="skip">Zum Inhalt springen</a>
+
+<header class="bar">
+  <div class="wrap bar-in">
+    <a class="brand" href="./"><img src="../icon-96.png" width="32" height="32" alt=""><span>Cardio Isles</span></a>
+    <div class="bar-end">
+      <span class="soon" data-key="bar-soon"><span class="soon-l">Bald im App Store</span><span class="soon-s">Bald</span></span>
+      <a id="lang-toggle" href="../" hreflang="en" aria-label="Switch to English" lang="en">English</a>
+    </div>
+  </div>
+</header>
+
+<main id="inhalt">
+
+<!-- HERO: das Spiel im Querformat, Nebelbänke links und rechts dahinter -->
+<section class="hero" aria-labelledby="h-hero">
+  <div class="wrap hero-top">
+    <h1 id="h-hero" data-key="tagline">Aus deinem Cardio&#8209;Training wird ein Inselabenteuer.</h1>
+    <div>
+      <p class="sub" data-key="sub">Cardio Isles liest dein Fitnessgerät per Bluetooth. Jeder Meter auf Crosstrainer, Bike, Laufband, Rudergerät oder Stepper bringt deine Figur über die Insel voran und lichtet den Nebel. Ohne Gerät spielst du draussen mit der Apple Watch mit.</p>
+      <p class="note" data-key="note"><strong>Bald im App Store.</strong> Die erste Insel ist gratis, danach einmalig kaufen. Kein Abo.</p>
+      <div class="flags-m"><span class="flags" aria-hidden="true"><img src="../flags/gb.svg" width="18" height="12" alt=""><img src="../flags/de.svg" width="18" height="12" alt=""><img src="../flags/fr.svg" width="18" height="12" alt=""><img src="../flags/es.svg" width="18" height="12" alt=""><img src="../flags/it.svg" width="18" height="12" alt=""><img src="../flags/gr.svg" width="18" height="12" alt=""><img src="../flags/br.svg" width="18" height="12" alt=""><img src="../flags/ru.svg" width="18" height="12" alt=""><img src="../flags/cn.svg" width="18" height="12" alt=""><img src="../flags/tw.svg" width="18" height="12" alt=""></span><span data-key="langs-head">In 10 Sprachen</span></div>
+    </div>
+  </div>
+
+  <svg class="fog fog-l" viewBox="0 0 640 360" aria-hidden="true"><use href="#bank"/></svg>
+  <svg class="fog fog-r" viewBox="0 0 640 360" aria-hidden="true"><use href="#bank"/></svg>
+
+  <div class="wrap scene">
+    <img class="shadow" data-shot="live-quer" src="../screenshots/de/live-quer-1460.webp" srcset="../screenshots/de/live-quer-800.webp 800w, ../screenshots/de/live-quer-1200.webp 1200w, ../screenshots/de/live-quer-1460.webp 1460w" sizes="(max-width: 760px) calc(100vw - 40px), 920px" width="2760" height="1350" fetchpriority="high" alt="Cardio Isles im Training, iPhone quer: Ein Shiba läuft über die Waldinsel Farnwerd, voraus liegt das Wahrzeichen «Uralte Tanne» noch im Nebel, 490 Meter entfernt. Zeit 00:09, Puls 134, Tempo 7,7 km/h, Stufe 3" data-alt-en="Cardio Isles during a workout, iPhone in landscape: a Shiba walks across the forest island Fern Cay, the landmark “Ancient Fir” ahead is still in the fog, 490 meters away. Time 00:10, heart rate 134, speed 7.8 km/h, level 3">
+  </div>
+</section>
+
+<!-- DER WEG: echte Abfolge im Spiel, darum Wegpunkte -->
+<section class="trail" aria-labelledby="h-trail">
+  <div class="wrap">
+    <h2 id="h-trail" class="vh" data-key="trail-h">Der Weg über die Insel</h2>
+
+    <article class="stop">
+      <div>
+        <p class="way" data-key="w1">Start</p>
+        <h2 data-key="s1-h">Gerät einschalten, Start tippen.</h2>
+        <p data-key="s1-p">Schalte dein Fitnessgerät ein und wähle es in der App, sie merkt es sich. Mit Start läuft die Apple Watch mit und misst Puls und Kalorien. Ohne Uhr geht es auch, dann mit den Werten des Geräts.</p>
+        <p data-key="s1-p2">Kein Konto, keine Anmeldung.</p>
+      </div>
+      <div class="stop-vis">
+        <img class="phone shadow" data-shot="start" src="../screenshots/de/start-iphone-600.webp" srcset="../screenshots/de/start-iphone-400.webp 400w, ../screenshots/de/start-iphone-600.webp 600w" sizes="(max-width: 760px) 220px, 290px" width="1350" height="2760" loading="lazy" decoding="async" alt="Startseite von Cardio Isles: die Insel Hummelwerd, nächste Truhe in 80 Metern, grüner Knopf «Training starten», darunter das Wochenziel" data-alt-en="Cardio Isles start screen: the island Bumblebee Cay, next chest in 80 meters, green “Start workout” button, weekly goal below">
+      </div>
+    </article>
+
+    <article class="stop">
+      <div>
+        <p class="way" data-key="w2">Truhe</p>
+        <h2 data-key="s2-h">Am Weg warten Truhen voller Muscheln.</h2>
+        <p data-key="s2-p">Mit den Muscheln kaufst du im Laden Figuren, Hüte, Laternen, Spuren und Begleiter. 21 Figuren stehen zur Wahl, darunter Wanderin, Pinguin, Shiba, Spartaner und Wikingerin.</p>
+        <p data-key="s2-p2">Wer den Widerstand erhöht, findet versteckte Seitentruhen. Die Uhr zeigt, wie weit es bis zur nächsten Truhe ist.</p>
+      </div>
+      <div class="stop-vis">
+        <img class="phone shadow" data-shot="figuren" src="../screenshots/de/figuren-iphone-600.webp" srcset="../screenshots/de/figuren-iphone-400.webp 400w, ../screenshots/de/figuren-iphone-600.webp 600w" sizes="(max-width: 760px) 220px, 290px" width="1350" height="2760" loading="lazy" decoding="async" alt="Tab Figur: 3'172 Muscheln, Rang 3, die Glückskatze zur Anprobe, darunter weitere Figuren und der Knopf «Kaufen für 2'000»" data-alt-en="Character tab: 3,172 shells, rank 3, the Lucky Cat to try on, more characters below and the button “Buy for 2,000”">
+        <img class="watch shadow" data-shot="truhe-watch" src="../screenshots/de/truhe-watch-420.webp" srcset="../screenshots/de/truhe-watch-280.webp 280w, ../screenshots/de/truhe-watch-420.webp 420w, ../screenshots/de/truhe-watch-560.webp 560w" sizes="(max-width: 760px) 104px, 150px" width="560" height="880" loading="lazy" decoding="async" alt="Cardio Isles auf der Apple Watch: Insel Tannenholm, Truhe noch 323 Meter" data-alt-en="Cardio Isles on Apple Watch: island Fir Holm, chest in 323 meters">
+      </div>
+    </article>
+
+    <article class="stop">
+      <div>
+        <p class="way" data-key="w3">Wahrzeichen</p>
+        <h2 data-key="s3-h">Jeder Meter lichtet den Nebel.</h2>
+        <p data-key="s3-p">Jede Insel hat ihr Wahrzeichen. Zuerst liegt es im Nebel. Mit jedem Training siehst du mehr von der Insel, bis du davorstehst.</p>
+        <p data-key="s3-p2">Die Insel kennt Tag und Nacht, Regen, Schnee und fallendes Laub. Die Laterne deiner Figur leuchtet hell, wenn dein Puls im guten Bereich ist.</p>
+      </div>
+      <div class="stop-vis">
+        <img class="phone shadow" data-shot="insel" src="../screenshots/de/insel-iphone-600.webp" srcset="../screenshots/de/insel-iphone-400.webp 400w, ../screenshots/de/insel-iphone-600.webp 600w" sizes="(max-width: 760px) 220px, 290px" width="1350" height="2760" loading="lazy" decoding="async" alt="Tab Insel: die Waldinsel Farnwerd von oben, der Weg ist bis zur Hälfte frei, der Rest liegt im Nebel. 7,7 von 8,9 Kilometern, nächstes Ziel «Uralte Tanne» in 570 Metern" data-alt-en="Island tab: the forest island Fern Cay from above, half of the path is clear, the rest is in the fog. 7.7 of 8.9 kilometers, next goal “Ancient Fir” in 570 meters">
+      </div>
+    </article>
+
+    <article class="stop">
+      <div>
+        <p class="way" data-key="w4">Brücke</p>
+        <h2 data-key="s4-h">Über die Brücke geht es zur nächsten Insel.</h2>
+        <p data-key="s4-p">Wiesen, Wälder, Schnee, Vulkane, Wüsten: Die Inselkette hört nicht auf.</p>
+        <p data-key="s4-p2">Damit du dranbleibst, gibt es ein Wochenziel in Minuten, Serien, Ränge, Erfolge und Rekorde. Klappt eine Woche nicht, schützt ein Joker deine Serie.</p>
+      </div>
+      <div class="stop-vis">
+        <img class="phone shadow" data-shot="fortschritt" src="../screenshots/de/fortschritt-iphone-600.webp" srcset="../screenshots/de/fortschritt-iphone-400.webp 400w, ../screenshots/de/fortschritt-iphone-600.webp 600w" sizes="(max-width: 760px) 220px, 290px" width="1350" height="2760" loading="lazy" decoding="async" alt="Tab Fortschritt: Rang 3 von 10 «Dranbleiber», Wochenziel 24 von 56 Minuten, 1 Woche in Folge, Balken der Minuten pro Woche" data-alt-en="Progress tab: rank 3 of 10 “Regular”, weekly goal 24 of 56 minutes, 1 week in a row, bars of minutes per week">
+      </div>
+    </article>
+  </div>
+</section>
+
+<!-- GERÄTE -->
+<section class="gear" aria-labelledby="h-gear">
+  <div class="wrap">
+    <h2 id="h-gear" data-key="g-h">Für Crosstrainer, Bike, Laufband, Rudergerät und Stepper.</h2>
+    <div class="gear-grid">
+      <div>
+        <p data-key="g-p">Cardio Isles liest Zeit, Tempo, Distanz, Stufe, Trittfrequenz und Leistung per Bluetooth. Entwickelt und im Training erprobt am Life Fitness E1. In der App steht eine Liste mit 240 Modellen: Für jedes siehst du, ob und wie es sich verbindet.</p>
+        <p data-key="g-read"><strong>Die App liest dein Gerät nur.</strong> Sie steuert es nie und schickt ihm nie etwas.</p>
+      </div>
+      <div class="std">
+        <h3 data-key="g-std">Diese Protokolle liest die App</h3>
+        <ul>
+          <li data-key="g-l1"><strong>Bluetooth FTMS,</strong> der Standard für Fitnessgeräte</li>
+          <li data-key="g-l2"><strong>Bluetooth Cycling Power</strong> und Sensoren für Tempo und Trittfrequenz</li>
+          <li><strong>Concept2 PM5</strong></li>
+          <li><strong>Life Fitness Track Connect</strong></li>
+        </ul>
+      </div>
+    </div>
+    <p class="help" data-key="g-help">Läuft dein Gerät nicht? Schick uns aus der App die Diagnose. Wir sehen sie uns an und bauen dein Gerät nach Möglichkeit in ein Update ein. Geräte, die ihre Werte nur an die App des Herstellers geben, lassen sich nicht lesen.</p>
+    <div class="out">
+      <h3 data-key="o-h">Ohne Gerät: draussen mit der Apple Watch</h3>
+      <p data-key="o-p">Wähle Laufen, Gehen, Wandern oder Radfahren, auf der Uhr oder am iPhone. Die Apple Watch zeichnet das Training auf, misst die Strecke per GPS und speichert es samt Route in Apple Health. Die Insel läuft live mit, auf der Uhr und am iPhone.</p>
+      <p data-key="o-p2">Trainierst du lieber mit einer anderen App? Schalte in den Einstellungen «Apple Health» ein, dann zählen deine Läufe, Spaziergänge, Wanderungen und Radfahrten ebenfalls auf der Insel. Die App liest dabei nur.</p>
+    </div>
+  </div>
+</section>
+
+<!-- FAKTEN UND SCHLUSS -->
+<section class="facts" aria-labelledby="h-facts">
+  <div class="wrap">
+    <h2 id="h-facts" data-key="f-h">Was du wissen musst.</h2>
+    <dl class="dl">
+      <dt data-key="d-price-t">Preis</dt>
+      <dd data-key="d-price">Laden ist gratis. Gratis ist auch die erste Insel, höchstens sieben Tage lang ab deinem ersten Training. Danach schaltet ein einmaliger Kauf alle Inseln frei. Kein Abo. Dein Training läuft auch ohne Kauf weiter, nur die Figur wartet.</dd>
+      <dt data-key="d-watch-t">Apple Watch und Health</dt>
+      <dd data-key="d-watch">Die Uhr misst Puls und aktive Kalorien und speichert das Training in Apple Health: am Gerät als Crosstrainer-, Rad-, Lauf-, Ruder- oder Stepper-Training, draussen als Lauf, Spaziergang, Wanderung oder Radfahrt samt Route. Am Fitnessgerät funktioniert die App auch ohne Uhr.</dd>
+      <dt data-key="d-tv-t">Quer und am Fernseher</dt>
+      <dd data-key="d-tv">Hältst du das iPhone im Training quer, füllt die Insel den ganzen Bildschirm. Per AirPlay oder HDMI-Kabel läuft dasselbe Bild am Fernseher, Pause und Beenden bleiben am iPhone.</dd>
+      <dt data-key="d-priv-t">Datenschutz</dt>
+      <dd data-key="d-priv">Kein Konto, kein Server, keine Werbung, kein Tracking. Die App selbst baut keine Netzwerkverbindungen auf, einzige Ausnahme ist der Kauf über Apples App Store. Alles Übrige bleibt auf deinem iPhone und deiner Uhr. Draussen fragt die Uhr nach deinem Standort, um die Strecke per GPS zu messen. Die Route liegt mit dem Training in deinem Apple Health und nirgends sonst. <a href="../privacy.html#de">Datenschutzerklärung</a></dd>
+      <dt data-key="d-lang-t">Sprachen</dt>
+      <dd data-key="d-lang">Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch, Griechisch, Russisch und Chinesisch (vereinfacht und traditionell).</dd>
+      <dt data-key="d-req-t">Voraussetzungen</dt>
+      <dd data-key="d-req">iPhone mit iOS 18 oder neuer. Dazu ein Fitnessgerät mit Bluetooth oder, für das Training draussen, eine Apple Watch mit watchOS 11 oder neuer. Am Gerät misst die Uhr auf Wunsch Puls und Kalorien.</dd>
+      <dt data-key="d-med-t">Gesundheit</dt>
+      <dd data-key="d-med">Cardio Isles ist kein Medizinprodukt. Wenn du dich beim Training unwohl fühlst, brich ab und hol ärztlichen Rat ein.</dd>
+    </dl>
+    <div class="end">
+      <div>
+        <h2 data-key="cta-h">Cardio Isles kommt bald in den App Store.</h2>
+        <p data-key="cta-p">Fragen zur App oder zu deinem Fitnessgerät? Schreib uns.</p>
+      </div>
+      <div class="btns">
+        <a class="btn btn-1" href="mailto:hello@tekneio.com" data-key="cta-b1">E-Mail schreiben</a>
+        <a class="btn btn-2" href="../support.html#de" data-key="cta-b2">Hilfe und FAQ</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <div class="fgrid">
+      <div>
+        <div class="fbrand"><img src="../icon-96.png" width="40" height="40" loading="lazy" alt=""><strong>Cardio Isles</strong></div>
+        <p data-key="f-about">Fitness-Spiel für Crosstrainer, Bike, Laufband, Rudergerät und Stepper. Made in Switzerland.</p>
+      </div>
+      <div>
+        <h3 data-key="f-support">Support</h3>
+        <ul>
+          <li><a href="../support.html#de" data-key="f-help">Hilfe und FAQ</a></li>
+          <li><a href="mailto:hello@tekneio.com">hello@tekneio.com</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-key="f-legal">Rechtliches</h3>
+        <ul>
+          <li><a href="../privacy.html#de" data-key="f-privacy">Datenschutz</a></li>
+          <li><a href="../legal.html#de" data-key="f-notice">Rechtliche Hinweise</a></li>
+          <li><a href="https://www.apple.com/legal/internet-services/itunes/dev/stdeula/" data-key="f-terms">Lizenzbedingungen</a></li>
+        </ul>
+      </div>
+      <div>
+        <h3 data-key="f-more">Mehr von Tekneio</h3>
+        <ul>
+          <li><a href="https://streak.tekneio.com/" data-key="f-streak">Streak: Trainingskalender für iPhone und Apple Watch</a></li>
+          <li><a href="https://heartrelay.tekneio.com/" data-key="f-hr">Heart Relay: Apple Watch als Brustgurt</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="fbase">
+      <p data-key="f-copy">© 2026 TEKNEIO</p>
+    </div>
+    <p class="ftm" data-key="f-med">Cardio Isles ist kein Medizinprodukt. Puls, Pulszonen und Kalorien sind fürs Training und fürs Spiel gedacht, nicht für Diagnose oder Behandlung.</p>
+    <p class="ftm" data-key="f-tm">Apple, Apple Watch, AirPlay, iPhone und Apple Health sind Marken von Apple Inc. App Store ist eine Dienstleistungsmarke von Apple Inc. Life Fitness, Concept2, Keiser und weitere genannte Namen sind Marken ihrer Inhaber; Cardio Isles steht in keiner Verbindung zu ihnen. Bluetooth ist eine Marke der Bluetooth SIG, Inc.</p>
+  </div>
+</footer>
+
+<!-- Nebelbank: eine Form, zweimal gebraucht -->
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <radialGradient id="puff" cx=".42" cy=".34" r=".78">
+      <stop offset="0" stop-color="#ffffff"/><stop offset=".6" stop-color="#eef3f6"/><stop offset="1" stop-color="#c6d5dd"/>
+    </radialGradient>
+    <g id="bank" fill="url(#puff)">
+      <circle cx="470" cy="238" r="74"/><circle cx="352" cy="176" r="96"/><circle cx="548" cy="296" r="62"/>
+      <circle cx="232" cy="168" r="104"/><circle cx="118" cy="226" r="92"/><circle cx="416" cy="282" r="84"/>
+      <circle cx="300" cy="268" r="98"/><circle cx="176" cy="300" r="96"/><circle cx="48" cy="300" r="84"/>
+      <circle cx="606" cy="338" r="44"/>
+    </g>
+  </defs>
+</svg>
+
+<script>
+document.addEventListener('DOMContentLoaded', () => {
+  // nur-de:start
+  // Die englische Fassung ist die Hauptseite (../index.html, erzeugt mit tools/build-en.mjs).
+  // Wer keinen deutschen Browser hat, sieht den Knopf hervorgehoben.
+  if (!(navigator.language || 'de').toLowerCase().startsWith('de')) {
+    const en = document.getElementById('lang-toggle');
+    en.classList.add('is-hint');
+  }
+  // nur-de:ende
+});
+</script>
+</body>
+</html>

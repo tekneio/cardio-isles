@@ -1,0 +1,372 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — Cardio Isles</title>
+  <meta name="description" content="Privacy Policy of Cardio Isles, the fitness game for iPhone and Apple Watch. No servers, no accounts, no ads, no analytics. The app itself opens no network connections.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="canonical" href="https://cardioisles.tekneio.com/privacy.html">
+  <style>
+    :root {
+      --accent: #15803d;
+      --on-accent: #ffffff;
+      --bg: #ffffff;
+      --text: #1c1c1e;
+      --secondary: #6e6e73;
+      --border: #e5e5ea;
+      --card: #f2f2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --accent: #30d158;
+        --on-accent: #04180c;
+        --bg: #06141a;
+        --text: #f5f5f7;
+        --secondary: #98a4a8;
+        --border: #1d3540;
+        --card: #0d222b;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+    .lang-switch a {
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1.5px solid var(--border);
+      color: var(--secondary);
+      transition: all 0.15s;
+      cursor: pointer;
+    }
+    .lang-switch a.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--on-accent);
+    }
+    .section { display: none; }
+    .section.visible { display: block; }
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .app-icon img { width: 64px; height: 64px; border-radius: 16px; display: block; }
+    .app-title h1 { font-size: 24px; font-weight: 700; }
+    .app-title p { font-size: 14px; color: var(--secondary); margin-top: 2px; }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    h3 {
+      font-size: 16px;
+      font-weight: 600;
+      margin: 24px 0 8px;
+      color: var(--accent);
+    }
+    p { margin-bottom: 12px; color: var(--text); }
+    ul, ol { margin: 8px 0 12px 22px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .meta {
+      font-size: 13px;
+      color: var(--secondary);
+      margin-bottom: 32px;
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 600;
+      color: var(--secondary);
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 0 8px;
+      margin-left: 6px;
+      vertical-align: middle;
+    }
+    .card {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 16px 20px;
+      margin: 16px 0;
+      font-size: 15px;
+    }
+    .card strong { display: block; margin-bottom: 4px; }
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--secondary);
+    }
+    .footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="lang-switch">
+    <a href="#en" class="active">English</a>
+    <a href="#de">Deutsch</a>
+  </div>
+
+  <div id="lang-en" class="section visible">
+    <div class="app-header">
+      <div class="app-icon"><img src="icon.png" alt="Cardio Isles"></div>
+      <div class="app-title">
+        <h1>Cardio Isles</h1>
+        <p>Privacy Policy</p>
+      </div>
+    </div>
+
+    <div class="meta">
+      Last updated: December 19, 2026 (v3) &nbsp;&middot;&nbsp;
+      Developer: Anastasios Panagou, Switzerland &nbsp;&middot;&nbsp;
+      Platforms: iOS &amp; watchOS &nbsp;&middot;&nbsp;
+      <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>
+    </div>
+
+    <h2>1. Introduction</h2>
+    <p>This Privacy Policy explains how Cardio Isles (&ldquo;the app&rdquo;, &ldquo;we&rdquo;) processes your personal data. Cardio Isles reads the workout values of your home fitness machine over Bluetooth and turns the workout into an island adventure. With an Apple Watch it measures heart rate and active calories and saves the workout to Apple Health. Without a fitness machine, the Apple Watch records outdoor workouts (running, walking, hiking, cycling). The app follows a strict data minimization principle: it operates no servers, has no user accounts, uses no advertising, and integrates no analytics or crash-reporting SDKs. The app itself opens no network connections. The only exception is the purchase: price, purchase and restore go through Apple&rsquo;s App Store (see 2.5). Everything else described below happens on your devices.</p>
+    <div class="card"><strong>Controller</strong>Anastasios Panagou, Switzerland<br><a href="mailto:hello@tekneio.com">hello@tekneio.com</a></div>
+    <p>This policy takes into account the Swiss Federal Act on Data Protection (FADP) and, where applicable, the EU General Data Protection Regulation (GDPR). The app processes health data and location only with your explicit consent, which you give through the permissions of iOS and watchOS (Health, Bluetooth, Location Services) and can withdraw there at any time (Art. 9(2)(a) GDPR). The app creates no profiles and makes no automated individual decisions.</p>
+
+    <h2>2. Data We Process</h2>
+
+    <h3>2.1 Bluetooth and Your Fitness Machine</h3>
+    <p>During a workout, the app reads the values that the fitness machine you selected sends over Bluetooth: time, speed, distance, level, incline, cadence, steps, power, calories and, if the machine measures it (for example through its hand grips), heart rate. Without an Apple Watch and without a heart rate strap, the app uses this heart rate for the display, the heart rate zones and the summary, and saves it to Apple Health with the workout. To remember the machine, the app stores its name, its Bluetooth identifier and its type locally on the iPhone.</p>
+    <p>If you choose a heart rate strap in the settings, the app reads its heart rate over Bluetooth and remembers the strap in the same way as the machine.</p>
+    <p>The app only reads. It never controls a machine and never sends anything to it.</p>
+
+    <h3>2.2 Health Data (Apple Health) <span class="badge">Sensitive</span></h3>
+    <p>With your permission, the app reads from Apple Health: heart rate and active energy during the workout (through the Apple Watch), the distance covered during an outdoor workout, and your date of birth (for the heart rate zones; you can also enter your age by hand instead).</p>
+    <p>If you switch on &ldquo;Apple Health&rdquo; in the settings, the app also reads workouts that other apps or devices have saved to Apple Health (running, walking, hiking, cycling, rowing, elliptical, stair climbing), each with its type, start, duration, distance, active energy and heart rate, and counts them in the game. This applies only to workouts from the day you switch it on. The switch is off by default.</p>
+    <p>With your permission, the app writes to Apple Health: a workout on a fitness machine as an indoor elliptical, cycling, running, rowing or stepper workout, with duration, heart rate and active energy, plus values from the machine such as distance, level, speed and power as additional details; an outdoor workout as a running, walking, hiking or cycling workout with duration, heart rate, active energy, distance and, if you allow location access, its route (see 2.6). Workouts you add by hand are also written to Apple Health by the iPhone if you wish. If you do not use an Apple Watch, the iPhone writes a workout on a fitness machine itself; if the watch later reports the same workout, the app removes its own entry from Apple Health again so that it is not there twice.</p>
+    <p>Health data is processed on your devices only. The app never sends Health data to us, to servers, or to advertising or analytics providers. You can revoke access at any time in Settings &gt; Privacy &amp; Security &gt; Health &gt; Cardio Isles.</p>
+
+    <h3>2.3 Workout History, Game Progress and Settings</h3>
+    <p>The following is stored locally on your iPhone: your workout history (duration, distance, calories, heart rate, level, speed, power, type of machine or activity, source), your game progress (shells, characters, equipment) and your settings. Live values and game progress are exchanged between the iPhone and the Apple Watch using Apple&rsquo;s WatchConnectivity. Locations are not part of this.</p>
+    <p>The app has no cloud sync of its own. If iCloud Backup is switched on for your iPhone, the app&rsquo;s data is part of that backup by Apple, as with any other app.</p>
+
+    <h3>2.4 Diagnostics</h3>
+    <p>If a machine does not work, you can share a diagnostic report from the machine details. It contains the machine&rsquo;s name, manufacturer, model and firmware, its Bluetooth services and advertisement, its data packets in hexadecimal form together with the values the app reads from them (up to 60 seconds if you make a recording), connection errors, the versions of the app and of iOS, your iPhone model and what you enter about the machine&rsquo;s display. The data packets can contain workout values such as speed and power and, if the machine passes it on, heart rate. You see the report before you share it. It leaves your iPhone only if you share it, and only to where you share it.</p>
+
+    <h3>2.5 Purchase</h3>
+    <p>The download is free. The one-time purchase &ldquo;All islands&rdquo; is handled entirely by Apple through the App Store. We receive no personal data about you, only anonymous sales statistics. On your iPhone the app remembers whether the purchase exists and when your first workout was (the start of the free period). The purchase stays with your Apple account and can be restored in the app&rsquo;s settings. See <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Apple&rsquo;s Privacy Policy</a>.</p>
+
+    <h3>2.6 Location on the Apple Watch</h3>
+    <p>For an outdoor workout, the Apple Watch asks for your location (&ldquo;While Using the App&rdquo;). The app uses it during the workout for two things: it calculates the distance covered, and it saves the route together with the workout to Apple Health, so that you can see it on the map there and in the Fitness app.</p>
+    <p>The app itself stores no locations, shows no map and transmits no locations to the iPhone, to us or to third parties. Outside an outdoor workout it does not use your location. The iPhone app never requests it. Without location access, the watch estimates the distance from your movement and no route is saved.</p>
+    <p>You can change location access at any time in Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Cardio Isles, and the saving of routes in Settings &gt; Privacy &amp; Security &gt; Health &gt; Cardio Isles.</p>
+
+    <h2>3. What We Do NOT Collect</h2>
+    <ul>
+      <li>No advertising identifiers (IDFA)</li>
+      <li>No analytics, crash-reporting or tracking SDKs</li>
+      <li>No accounts and no e-mail addresses, unless you write to us (see 4)</li>
+      <li>No transmission of your location: it is used only on the Apple Watch during an outdoor workout (see 2.6)</li>
+      <li>No server-side storage; the app itself opens no network connections (the only exception is the purchase through Apple&rsquo;s App Store, see 2.5)</li>
+      <li>No sale or sharing of data for marketing purposes</li>
+    </ul>
+    <p>Apple may provide us with aggregated, anonymous diagnostics and usage statistics in App Store Connect if you have enabled &ldquo;Share with App Developers&rdquo; in iOS. This is an Apple feature controlled in your iOS settings, not something the app collects itself.</p>
+
+    <h2>4. Support and Website</h2>
+    <p>If you write to <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>, we receive your e-mail address, your message and anything you attach. The mailbox is hosted by Infomaniak Network SA in Switzerland. If you share the diagnostic report from the app (see 2.4), it is sent only if and where you choose, for example to us by e-mail. The diagnostic report can contain your heart rate. If you send it to us, you consent to this processing; we use it only to support your machine. We use all of this data solely to answer your request and delete it once the matter is closed, at the latest after 12 months.</p>
+    <p>This website is hosted on GitHub Pages (GitHub, Inc., USA). When you visit it, GitHub processes your IP address and the request for security purposes and keeps it in its server logs; see <a href="https://docs.github.com/en/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">GitHub&rsquo;s Privacy Statement</a>. The site itself sets no cookies and uses no analytics.</p>
+
+    <h2>5. Storage and Deletion</h2>
+    <p>The app&rsquo;s data is kept only on your devices: workout history, game progress and settings on the iPhone and the Apple Watch, and workouts and routes in Apple Health as well if you have allowed that. We have no access to this data and can neither view nor delete it. It stays there until you delete it:</p>
+    <ul>
+      <li><strong>Workout history, game progress and settings:</strong> Deleting the app removes all its data from the iPhone and the watch.</li>
+      <li><strong>Workouts and routes in Apple Health:</strong> You delete them in the Health app.</li>
+      <li><strong>iPhone backups:</strong> App data contained in an iCloud backup is managed in your iCloud settings at Apple.</li>
+    </ul>
+    <p>The purchase stays with your Apple account. E-mails and diagnostic reports you send us are deleted once the matter is closed, at the latest after 12 months (see 4).</p>
+
+    <h2>6. Your Rights</h2>
+    <p>Depending on where you live, you may have the right to access, rectify, erase or restrict the processing of your personal data, to data portability, to object to processing and to withdraw consent. Since the app&rsquo;s data stays on your devices, you exercise these rights directly there:</p>
+    <ul>
+      <li><strong>Withdraw consent:</strong> Health access in Settings &gt; Privacy &amp; Security &gt; Health &gt; Cardio Isles, location in Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Cardio Isles, Bluetooth in Settings &gt; Privacy &amp; Security &gt; Bluetooth.</li>
+      <li><strong>Access:</strong> You see your data in the app (history, progress) and in the Health app. We hold no data about you unless you have written to us.</li>
+      <li><strong>Erasure:</strong> see 5.</li>
+    </ul>
+    <p>For anything else contact <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>. A response will usually be provided within 30 days.</p>
+
+    <h2>7. Right to Lodge a Complaint</h2>
+    <div class="card"><strong>Switzerland</strong>Federal Data Protection and Information Commissioner (FDPIC)<br><a href="https://www.edoeb.admin.ch" target="_blank" rel="noopener">www.edoeb.admin.ch</a></div>
+    <div class="card"><strong>European Union</strong>The data protection authority in your member state of residence.<br>Directory: <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank" rel="noopener">edpb.europa.eu</a></div>
+
+    <h2>8. Security</h2>
+    <p>Data is protected by iOS and watchOS sandboxing and device encryption. Over Bluetooth, the app only receives values from the machine you selected and sends nothing to it. The app operates no servers and itself opens no network connections; the purchase goes through Apple&rsquo;s App Store.</p>
+
+    <h2>9. Children</h2>
+    <p>Cardio Isles is not directed at children. We do not knowingly collect personal data from children. If you believe a child has provided personal data through the app, please contact <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>.</p>
+
+    <h2>10. Changes</h2>
+    <p>This policy may be updated from time to time. The &ldquo;Last updated&rdquo; date at the top reflects the current version. Material changes are announced on this page.</p>
+
+    <div class="footer">
+      <strong>Contact:</strong> Anastasios Panagou, Switzerland &middot; <a href="mailto:hello@tekneio.com">hello@tekneio.com</a><br>
+      <a href="./">Cardio Isles</a> &middot;
+      <a href="support.html#en">Support &amp; FAQ</a> &middot;
+      <a href="legal.html#en">Legal Notice</a>
+    </div>
+
+  </div><!-- /lang-en -->
+
+  <div id="lang-de" class="section">
+    <div class="app-header">
+      <div class="app-icon"><img src="icon.png" alt="Cardio Isles"></div>
+      <div class="app-title">
+        <h1>Cardio Isles</h1>
+        <p>Datenschutzerklärung</p>
+      </div>
+    </div>
+
+    <div class="meta">
+      Zuletzt aktualisiert: 19. Dezember 2026 (v3) &nbsp;&middot;&nbsp;
+      Entwickler: Anastasios Panagou, Schweiz &nbsp;&middot;&nbsp;
+      Plattformen: iOS &amp; watchOS &nbsp;&middot;&nbsp;
+      <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>
+    </div>
+
+    <h2>1. Einleitung</h2>
+    <p>Diese Datenschutzerklärung beschreibt, wie Cardio Isles («die App», «wir») Ihre Personendaten bearbeitet. Cardio Isles liest die Trainingswerte Ihres Heim-Fitnessgeräts per Bluetooth und macht aus dem Training ein Inselabenteuer. Mit einer Apple Watch misst die App Puls und aktive Kalorien und speichert das Training in Apple Health. Ohne Fitnessgerät zeichnet die Apple Watch Trainings im Freien auf (Laufen, Gehen, Wandern, Radfahren). Die App folgt dem Grundsatz der Datensparsamkeit: Sie betreibt keine Server, kennt keine Benutzerkonten, zeigt keine Werbung und enthält keine Analyse- oder Absturzberichts-SDKs. Die App selbst baut keine Netzwerkverbindungen auf. Einzige Ausnahme ist der Kauf: Preis, Kauf und Wiederherstellen laufen über den App Store von Apple (siehe 2.5). Alles Übrige geschieht auf Ihren Geräten.</p>
+    <div class="card"><strong>Verantwortliche Person</strong>Anastasios Panagou, Schweiz<br><a href="mailto:hello@tekneio.com">hello@tekneio.com</a></div>
+    <p>Diese Erklärung berücksichtigt das Schweizer Datenschutzgesetz (DSG) und, soweit anwendbar, die EU-Datenschutz-Grundverordnung (DSGVO). Gesundheitsdaten und Standort bearbeitet die App nur mit Ihrer ausdrücklichen Einwilligung, die Sie über die Freigaben von iOS und watchOS (Health, Bluetooth, Ortungsdienste) erteilen und dort jederzeit widerrufen können (Art. 9 Abs. 2 lit. a DSGVO). Die App erstellt keine Profile und trifft keine automatisierten Einzelentscheidungen.</p>
+
+    <h2>2. Daten, die wir bearbeiten</h2>
+
+    <h3>2.1 Bluetooth und Ihr Fitnessgerät</h3>
+    <p>Während eines Trainings liest die App die Werte, die das von Ihnen gewählte Fitnessgerät per Bluetooth sendet: Zeit, Tempo, Distanz, Stufe, Steigung, Trittfrequenz, Schritte, Leistung, Kalorien und, wenn das Gerät ihn misst (zum Beispiel über die Handgriffe), den Puls. Ohne Apple Watch und ohne Pulsgurt nutzt die App diesen Puls für Anzeige, Pulszonen und Auswertung und speichert ihn mit dem Training in Apple Health. Die App merkt sich das Gerät: Sie speichert dessen Namen, dessen Bluetooth-Kennung und die Art des Geräts lokal auf dem iPhone.</p>
+    <p>Wählen Sie in den Einstellungen einen Pulsgurt, liest die App dessen Puls per Bluetooth und merkt sich den Gurt wie das Fitnessgerät.</p>
+    <p>Die App liest nur. Sie steuert ein Gerät nie und sendet ihm nie etwas.</p>
+
+    <h3>2.2 Gesundheitsdaten (Apple Health) <span class="badge">Sensibel</span></h3>
+    <p>Mit Ihrer Erlaubnis liest die App aus Apple Health: Puls und aktive Energie während des Trainings (über die Apple Watch), bei einem Training im Freien zusätzlich die zurückgelegte Strecke, sowie Ihr Geburtsdatum (für die Pulszonen; Sie können Ihr Alter stattdessen auch von Hand eingeben).</p>
+    <p>Schalten Sie in den Einstellungen «Apple Health» ein, liest die App ausserdem Trainings, die andere Apps oder Geräte in Apple Health gespeichert haben (Laufen, Gehen, Wandern, Radfahren, Rudern, Crosstrainer, Treppensteigen), jeweils mit Art, Beginn, Dauer, Strecke, aktiver Energie und Puls, und zählt sie im Spiel mit. Das gilt nur für Trainings ab dem Tag des Einschaltens. Der Schalter ist standardmässig aus.</p>
+    <p>Mit Ihrer Erlaubnis schreibt die App in Apple Health: ein Training am Fitnessgerät als Crosstrainer-, Rad-, Lauf-, Ruder- oder Stepper-Training (indoor) mit Dauer, Puls und aktiver Energie, dazu Werte des Geräts wie Distanz, Stufe, Tempo und Leistung als Zusatzangaben; ein Training im Freien als Lauf-, Geh-, Wander- oder Radtraining mit Dauer, Puls, aktiver Energie, Strecke und, wenn Sie den Standort freigeben, der Route (siehe 2.6). Von Hand nachgetragene Trainings schreibt das iPhone auf Wunsch ebenfalls in Apple Health. Nutzen Sie keine Apple Watch, schreibt das iPhone ein Training am Fitnessgerät selbst; meldet die Uhr später dasselbe Training, entfernt die App ihren eigenen Eintrag wieder aus Apple Health, damit es dort nicht doppelt steht.</p>
+    <p>Gesundheitsdaten werden ausschliesslich auf Ihren Geräten bearbeitet. Die App sendet keine Gesundheitsdaten an uns, an Server oder an Werbe- oder Analyseanbieter. Den Zugriff können Sie jederzeit unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Health &gt; Cardio Isles entziehen.</p>
+
+    <h3>2.3 Trainingsverlauf, Spielstand und Einstellungen</h3>
+    <p>Lokal auf Ihrem iPhone gespeichert werden: Ihr Trainingsverlauf (Dauer, Distanz, Kalorien, Puls, Stufe, Tempo, Leistung, Geräteart oder Sportart, Herkunft), Ihr Spielstand (Muscheln, Figuren, Ausstattung) und Ihre Einstellungen. Zwischen iPhone und Apple Watch werden Live-Werte und Spielstand über Apples WatchConnectivity ausgetauscht. Standorte gehören nicht dazu.</p>
+    <p>Die App hat keinen eigenen Cloud-Abgleich. Ist das iCloud-Backup Ihres iPhones eingeschaltet, sind die Daten der App wie bei jeder anderen App Teil dieses Backups von Apple.</p>
+
+    <h3>2.4 Diagnose</h3>
+    <p>Funktioniert ein Gerät nicht, können Sie in den Gerätedetails eine Diagnose teilen. Sie enthält Gerätename, Hersteller, Modell und Firmware, die Bluetooth-Dienste und die Funkkennung des Geräts, seine Datenpakete in hexadezimaler Form mit den Werten, die die App daraus liest (bei einer Aufzeichnung bis zu 60 Sekunden), Fehlermeldungen der Verbindung, die Version der App und von iOS, Ihr iPhone-Modell und Ihre Angabe zur Anzeige des Geräts. Die Datenpakete können Trainingswerte wie Tempo und Leistung enthalten und, falls das Gerät ihn weitergibt, den Puls. Sie sehen die Diagnose, bevor Sie sie teilen. Sie verlässt Ihr iPhone nur, wenn Sie sie teilen, und nur dorthin, wohin Sie sie teilen.</p>
+
+    <h3>2.5 Kauf</h3>
+    <p>Der Download ist gratis. Den einmaligen Kauf «Alle Inseln» wickelt Apple über den App Store vollständig ab. Wir erhalten dabei keine Personendaten, nur anonyme Verkaufsstatistiken. Auf dem iPhone merkt sich die App, ob der Kauf vorliegt und wann Ihr erstes Training war (Beginn der Gratis-Zeit). Der Kauf bleibt mit Ihrem Apple-Konto verbunden und lässt sich in den Einstellungen der App wiederherstellen. Siehe <a href="https://www.apple.com/legal/privacy/" target="_blank" rel="noopener">Datenschutzrichtlinie von Apple</a>.</p>
+
+    <h3>2.6 Standort auf der Apple Watch</h3>
+    <p>Bei einem Training im Freien fragt die Apple Watch nach Ihrem Standort («Beim Verwenden der App»). Die App nutzt ihn während des Trainings für zwei Dinge: Sie berechnet daraus die zurückgelegte Strecke, und sie speichert die Route zusammen mit dem Training in Apple Health, damit Sie sie dort und in der App «Fitness» auf der Karte sehen.</p>
+    <p>Die App selbst speichert keine Standorte, zeigt keine Karte und überträgt keine Standorte an das iPhone, an uns oder an Dritte. Ausserhalb eines Trainings im Freien nutzt sie den Standort nicht. Die iPhone-App fragt ihn nie ab. Ohne Freigabe schätzt die Uhr die Strecke aus Ihren Bewegungen, eine Route wird dann nicht gespeichert.</p>
+    <p>Die Freigabe ändern Sie jederzeit unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Ortungsdienste &gt; Cardio Isles, das Speichern von Routen unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Health &gt; Cardio Isles.</p>
+
+    <h2>3. Was wir nicht erfassen</h2>
+    <ul>
+      <li>Keine Werbe-IDs (IDFA)</li>
+      <li>Keine Analyse-, Absturzberichts- oder Tracking-SDKs</li>
+      <li>Keine Konten und keine E-Mail-Adressen, ausser Sie schreiben uns (siehe 4)</li>
+      <li>Keine Übermittlung Ihres Standorts: Er wird nur auf der Apple Watch während eines Trainings im Freien genutzt (siehe 2.6)</li>
+      <li>Keine serverseitige Speicherung; die App selbst baut keine Netzwerkverbindungen auf (einzige Ausnahme ist der Kauf über den App Store von Apple, siehe 2.5)</li>
+      <li>Kein Verkauf und keine Weitergabe von Daten zu Marketingzwecken</li>
+    </ul>
+    <p>Apple kann uns in App Store Connect zusammengefasste, anonyme Diagnose- und Nutzungsstatistiken bereitstellen, wenn Sie in iOS «Mit App-Entwicklern teilen» aktiviert haben. Das ist eine Funktion von Apple, die Sie in den iOS-Einstellungen steuern, keine Erhebung durch die App.</p>
+
+    <h2>4. Support und Website</h2>
+    <p>Wenn Sie an <a href="mailto:hello@tekneio.com">hello@tekneio.com</a> schreiben, erhalten wir Ihre E-Mail-Adresse, Ihre Nachricht und allfällige Anhänge. Das Postfach liegt bei Infomaniak Network SA in der Schweiz. Wenn Sie die Diagnose aus der App teilen (siehe 2.4), wird sie nur dann und nur dorthin gesendet, wo Sie es wählen, zum Beispiel per E-Mail an uns. Die Diagnose kann Ihren Puls enthalten. Wenn Sie sie uns senden, willigen Sie in diese Bearbeitung ein; wir verwenden sie nur, um Ihr Gerät zu unterstützen. Alle diese Daten verwenden wir ausschliesslich zur Beantwortung Ihrer Anfrage und löschen sie nach Abschluss, spätestens nach 12 Monaten.</p>
+    <p>Diese Website wird auf GitHub Pages (GitHub, Inc., USA) betrieben. Beim Besuch verarbeitet GitHub Ihre IP-Adresse und die Anfrage aus Sicherheitsgründen und speichert sie in seinen Server-Logs; siehe <a href="https://docs.github.com/de/site-policy/privacy-policies/github-general-privacy-statement" target="_blank" rel="noopener">Datenschutzerklärung von GitHub</a>. Die Website selbst setzt keine Cookies und verwendet keine Analysetools.</p>
+
+    <h2>5. Aufbewahrung und Löschung</h2>
+    <p>Die Daten der App liegen nur auf Ihren Geräten: Trainingsverlauf, Spielstand und Einstellungen auf dem iPhone und der Apple Watch, Trainings und Routen zusätzlich in Apple Health, wenn Sie das erlaubt haben. Wir haben keinen Zugriff auf diese Daten und können sie weder einsehen noch löschen. Sie bleiben dort, bis Sie sie löschen:</p>
+    <ul>
+      <li><strong>Trainingsverlauf, Spielstand und Einstellungen:</strong> Das Löschen der App entfernt alle ihre Daten von iPhone und Uhr.</li>
+      <li><strong>Trainings und Routen in Apple Health:</strong> Sie löschen sie in der Health-App.</li>
+      <li><strong>iPhone-Backups:</strong> App-Daten in einem iCloud-Backup verwalten Sie in Ihren iCloud-Einstellungen bei Apple.</li>
+    </ul>
+    <p>Der Kauf bleibt bei Ihrem Apple-Konto. E-Mails und Diagnosen, die Sie uns senden, löschen wir nach Abschluss der Anfrage, spätestens nach 12 Monaten (siehe 4).</p>
+
+    <h2>6. Ihre Rechte</h2>
+    <p>Je nach Wohnsitz haben Sie das Recht auf Auskunft, Berichtigung, Löschung, Einschränkung der Bearbeitung, Datenübertragbarkeit, Widerspruch und Widerruf einer Einwilligung. Da die Daten der App auf Ihren Geräten bleiben, üben Sie diese Rechte direkt dort aus:</p>
+    <ul>
+      <li><strong>Einwilligung widerrufen:</strong> Health-Zugriff unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Health &gt; Cardio Isles, Standort unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Ortungsdienste &gt; Cardio Isles, Bluetooth unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Bluetooth.</li>
+      <li><strong>Auskunft:</strong> Ihre Daten sehen Sie in der App (Verlauf, Fortschritt) und in der Health-App. Wir haben keine Daten über Sie, ausser Sie haben uns geschrieben.</li>
+      <li><strong>Löschung:</strong> siehe 5.</li>
+    </ul>
+    <p>Für alles Weitere: <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>. Sie erhalten in der Regel innerhalb von 30 Tagen eine Antwort.</p>
+
+    <h2>7. Beschwerderecht</h2>
+    <div class="card"><strong>Schweiz</strong>Eidgenössischer Datenschutz- und Öffentlichkeitsbeauftragter (EDÖB)<br><a href="https://www.edoeb.admin.ch" target="_blank" rel="noopener">www.edoeb.admin.ch</a></div>
+    <div class="card"><strong>Europäische Union</strong>Die Datenschutzbehörde Ihres Wohnsitzstaats.<br>Verzeichnis: <a href="https://www.edpb.europa.eu/about-edpb/about-edpb/members_en" target="_blank" rel="noopener">edpb.europa.eu</a></div>
+
+    <h2>8. Datensicherheit</h2>
+    <p>Die Daten sind durch die Sandbox von iOS und watchOS und die Geräteverschlüsselung geschützt. Über Bluetooth empfängt die App nur Werte des von Ihnen gewählten Geräts und sendet ihm nichts. Die App betreibt keine Server und baut selbst keine Netzwerkverbindungen auf; der Kauf läuft über den App Store von Apple.</p>
+
+    <h2>9. Kinder</h2>
+    <p>Cardio Isles richtet sich nicht an Kinder. Wir erfassen wissentlich keine Personendaten von Kindern. Falls Sie glauben, dass ein Kind über die App Personendaten übermittelt hat, schreiben Sie bitte an <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>.</p>
+
+    <h2>10. Änderungen</h2>
+    <p>Wir können diese Erklärung aktualisieren. Das Datum «Zuletzt aktualisiert» zeigt den aktuellen Stand. Wesentliche Änderungen geben wir auf dieser Seite bekannt.</p>
+
+    <div class="footer">
+      <strong>Kontakt:</strong> Anastasios Panagou, Schweiz &middot; <a href="mailto:hello@tekneio.com">hello@tekneio.com</a><br>
+      <a href="de/">Cardio Isles</a> &middot;
+      <a href="support.html#de">Hilfe &amp; FAQ</a> &middot;
+      <a href="legal.html#de">Rechtliche Hinweise</a>
+    </div>
+
+  </div><!-- /lang-de -->
+
+</div><!-- /container -->
+
+<script>
+  // Sprache: der Anker (#de, #en) geht vor, sonst die Browsersprache, sonst Englisch.
+  function showLang(lang) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('visible'));
+    document.getElementById('lang-' + lang).classList.add('visible');
+    document.querySelectorAll('.lang-switch a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + lang));
+    document.documentElement.lang = lang;
+  }
+  function pickLang() {
+    const h = location.hash.slice(1);
+    const de = h === 'de' || (h !== 'en' && (navigator.language || '').toLowerCase().startsWith('de'));
+    showLang(de ? 'de' : 'en');
+  }
+  document.addEventListener('DOMContentLoaded', pickLang);
+  window.addEventListener('hashchange', pickLang);
+</script>
+</body>
+</html>

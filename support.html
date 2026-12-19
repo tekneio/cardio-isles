@@ -1,0 +1,522 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Support — Cardio Isles</title>
+  <meta name="description" content="Help and FAQ for Cardio Isles: supported fitness machines and Bluetooth protocols (FTMS, Cycling Power, Concept2 PM5, Life Fitness Track Connect), connection problems, Apple Watch, Apple Health.">
+  <link rel="icon" type="image/png" href="icon.png">
+  <link rel="canonical" href="https://cardioisles.tekneio.com/support.html">
+  <style>
+    :root {
+      --accent: #15803d;
+      --on-accent: #ffffff;
+      --bg: #ffffff;
+      --text: #1c1c1e;
+      --secondary: #6e6e73;
+      --border: #e5e5ea;
+      --card: #f2f2f7;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --accent: #30d158;
+        --on-accent: #04180c;
+        --bg: #06141a;
+        --text: #f5f5f7;
+        --secondary: #98a4a8;
+        --border: #1d3540;
+        --card: #0d222b;
+      }
+    }
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.7;
+      font-size: 16px;
+    }
+    .container {
+      max-width: 720px;
+      margin: 0 auto;
+      padding: 48px 24px 80px;
+    }
+    .lang-switch {
+      display: flex;
+      gap: 8px;
+      margin-bottom: 40px;
+    }
+    .lang-switch a {
+      padding: 6px 16px;
+      border-radius: 20px;
+      font-size: 14px;
+      font-weight: 500;
+      text-decoration: none;
+      border: 1.5px solid var(--border);
+      color: var(--secondary);
+      transition: all 0.15s;
+      cursor: pointer;
+    }
+    .lang-switch a.active {
+      background: var(--accent);
+      border-color: var(--accent);
+      color: var(--on-accent);
+    }
+    .section { display: none; }
+    .section.visible { display: block; }
+    .app-header {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+      margin-bottom: 32px;
+    }
+    .app-icon {
+      width: 64px;
+      height: 64px;
+      border-radius: 16px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+    }
+    .app-icon img { width: 64px; height: 64px; border-radius: 16px; display: block; }
+    .app-title h1 { font-size: 24px; font-weight: 700; }
+    .app-title p { font-size: 14px; color: var(--secondary); margin-top: 2px; }
+    h2 {
+      font-size: 20px;
+      font-weight: 700;
+      margin: 36px 0 12px;
+      padding-bottom: 8px;
+      border-bottom: 1px solid var(--border);
+    }
+    p { margin-bottom: 12px; color: var(--text); }
+    ul, ol { margin: 8px 0 12px 22px; }
+    li { margin-bottom: 4px; }
+    a { color: var(--accent); text-decoration: none; }
+    a:hover { text-decoration: underline; }
+    .contact-card {
+      background: linear-gradient(135deg, rgba(48,209,88,0.12), rgba(92,198,192,0.08));
+      border: 1px solid rgba(48,209,88,0.30);
+      border-radius: 16px;
+      padding: 20px 24px;
+      margin: 24px 0;
+    }
+    .contact-card .email {
+      font-size: 18px;
+      font-weight: 600;
+    }
+    details {
+      background: var(--card);
+      border-radius: 12px;
+      padding: 4px 20px;
+      margin: 12px 0;
+      transition: all 0.2s;
+    }
+    details[open] {
+      padding-bottom: 16px;
+    }
+    summary {
+      padding: 16px 0;
+      font-weight: 600;
+      cursor: pointer;
+      list-style: none;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    summary::-webkit-details-marker { display: none; }
+    summary::before {
+      content: '+';
+      font-size: 22px;
+      font-weight: 300;
+      color: var(--accent);
+      transition: transform 0.2s;
+      width: 20px;
+      flex-shrink: 0;
+    }
+    details[open] summary::before { content: '–'; }
+    details p, details ol, details ul { margin-bottom: 8px; }
+    .footer {
+      margin-top: 48px;
+      padding-top: 24px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--secondary);
+    }
+    .footer a { color: var(--accent); }
+  </style>
+</head>
+<body>
+<div class="container">
+
+  <div class="lang-switch">
+    <a href="#en" class="active">English</a>
+    <a href="#de">Deutsch</a>
+  </div>
+
+  <div id="lang-en" class="section visible">
+    <div class="app-header">
+      <div class="app-icon"><img src="icon.png" alt="Cardio Isles"></div>
+      <div class="app-title">
+        <h1>Cardio Isles</h1>
+        <p>Support &amp; FAQ</p>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <p style="margin-bottom:6px; color:var(--secondary); font-size:14px;">Questions, problems, ideas?</p>
+      <span class="email"><a href="mailto:hello@tekneio.com?subject=Cardio%20Isles%20Support">hello@tekneio.com</a></span>
+      <p style="margin:8px 0 0; font-size:13px; color:var(--secondary);">Include your iPhone and watch model and your fitness machine (brand, model, console). If a machine does not work, add the diagnostic report from the machine details.</p>
+    </div>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <details>
+      <summary>What is free, and what does the app cost?</summary>
+
+      <p>The download is free. So is the first island, for at most seven days from your first workout. After that a one-time purchase unlocks all islands, with no subscription. The app shows the price for your country before you buy. Without the purchase your training carries on, only the character waits on the first island.</p>
+    </details>
+    <details>
+      <summary>How do I restore my purchase?</summary>
+
+      <p>In Settings (gear icon on the Workout tab), tap &ldquo;Restore purchase&rdquo;. The purchase belongs to your Apple account. Refunds are handled by Apple at <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+    </details>
+    <details>
+      <summary>Which machines work, and where is the list?</summary>
+
+      <p>Cardio Isles is made for ellipticals, bikes, treadmills, rowers and steppers. It reads these Bluetooth protocols: FTMS (the standard for fitness machines), Cycling Power, speed/cadence sensors, Concept2 PM5 and Life Fitness Track Connect.</p>
+      <p>The app was developed and proven in training on the Life Fitness E1 with the Track Connect console. The other protocols are implemented to the published standard or the maker&rsquo;s protocol.</p>
+      <p>The app contains a list of 240 models. For each one you see whether and how it connects. You find it in Settings (gear icon on the Workout tab) under &ldquo;Supported machines&rdquo;. If your machine is missing, write to hello@tekneio.com.</p>
+    </details>
+    <details>
+      <summary>My machine is not found</summary>
+
+      <ol>
+        <li>Switch the machine on and move it briefly.</li>
+        <li>Close the manufacturer&rsquo;s app. Many machines allow only one connection at a time.</li>
+        <li>Move the iPhone close to the machine.</li>
+        <li>Look in the section for other Bluetooth devices in the app.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>The machine connects but no values arrive, or the app says the machine cannot be read</summary>
+
+      <p>In the machine details under &ldquo;Diagnosis&rdquo;, record a minute of your workout, enter what the machine itself displays, and share the diagnostic report, for example by e-mail to <a href="mailto:hello@tekneio.com?subject=Cardio%20Isles%20Diagnostics">hello@tekneio.com</a>. It contains the machine&rsquo;s name, manufacturer, model and firmware, its Bluetooth services and advertisement, its data packets in hexadecimal form together with the values the app reads from them (up to 60 seconds if you make a recording), connection errors, the versions of the app and of iOS, your iPhone model and what you enter about the machine&rsquo;s display. The data packets can contain workout values such as speed and power and, if the machine passes it on, heart rate. You see the report before you share it. It leaves your iPhone only if you share it, and only to where you share it.</p>
+    </details>
+    <details>
+      <summary>My machine does not work. Can you add it?</summary>
+
+      <p>Often yes, and you can help. This is how to report a machine:</p>
+      <ol>
+        <li>Choose the machine in the app, even if it is listed under &ldquo;Other Bluetooth devices&rdquo;.</li>
+        <li>In the machine details under &ldquo;Diagnosis&rdquo;, record a minute of your workout and enter what the machine itself displays.</li>
+        <li>Share the diagnosis by e-mail to <a href="mailto:hello@tekneio.com?subject=Cardio%20Isles%20Diagnostics">hello@tekneio.com</a>.</li>
+      </ol>
+      <p>We look at every report and, where possible, add the machine in an update. That does not work for every machine: some only send their values once the maker&rsquo;s app tells them to, and Cardio Isles only reads. If your machine does not appear in the app at all, write to us with its brand and model.</p>
+    </details>
+    <details>
+      <summary>You sent me a profile file. What do I do with it?</summary>
+
+      <p>Open the file (it ends in .cardioprofile) on your iPhone with Cardio Isles, for example from the e-mail through &ldquo;Share&rdquo;, or import it in Settings under &ldquo;Machine profiles&rdquo;. A new profile is on trial first: connect the machine, compare the values in the machine details with the display on the machine and tap &ldquo;Values are correct&rdquo;. Only then do the values count for a workout. If they do not match, write to us.</p>
+    </details>
+    <details>
+      <summary>My elliptical is recognised as a bike</summary>
+
+      <p>Open the machine details and change the machine type.</p>
+    </details>
+    <details>
+      <summary>Why does my Peloton or iFit machine not work?</summary>
+
+      <p>Cardio Isles cannot read machines that give their values only to the manufacturer&rsquo;s app or send them only on command. Examples are Peloton, iFit machines from NordicTrack and ProForm, and many low-cost consoles without FTMS. Cardio Isles only reads and never sends anything to a machine, so it does not send such commands either.</p>
+      <p>You can still add a workout by hand.</p>
+    </details>
+    <details>
+      <summary>Does the app control my machine?</summary>
+
+      <p>No, never. Cardio Isles only reads the values the machine sends. It does not change resistance, speed or incline and never sends anything to the machine.</p>
+    </details>
+    <details>
+      <summary>The watch does not start or delivers no heart rate</summary>
+
+      <ul>
+        <li>Check that the Cardio Isles watch app is installed on your Apple Watch.</li>
+        <li>Check that access to Apple Health is allowed for Cardio Isles.</li>
+        <li>If the top of the screen says &ldquo;Watch: no heart rate&rdquo;, the watch is connected but is not measuring right now. Check how the watch sits and its band.</li>
+        <li>If it says &ldquo;Watch not reachable&rdquo;, the link between watch and iPhone is missing. Keep your iPhone nearby; Bluetooth must be on for both.</li>
+      </ul>
+      <p>After the start, the first heart rate value can take a few seconds. The message goes away by itself as soon as the watch delivers heart rate again.</p>
+    </details>
+    <details>
+      <summary>How do I show the island on my TV or in landscape?</summary>
+
+      <p>On a TV over AirPlay:</p>
+      <ol>
+        <li>Open Control Center: swipe down from the top right.</li>
+        <li>Tap &ldquo;Screen Mirroring&rdquo; and choose your TV.</li>
+      </ol>
+      <p>Or connect your iPhone to the TV with an HDMI adapter. The app stays open and a running workout continues. The TV shows the island large in landscape, while Pause and End stay on your iPhone. In the Workout tab, the TV symbol at the top right shows whether a TV is connected.</p>
+      <p>Without a TV: turn your iPhone sideways during a workout and it shows the same view. If it does not rotate, the orientation lock is on in Control Center. Outside a workout the app stays upright.</p>
+    </details>
+    <details>
+      <summary>Can I train without an Apple Watch?</summary>
+
+      <p>Yes, on a fitness machine. Without a watch the app takes heart rate from a Bluetooth heart rate strap (Settings &gt; Heart rate strap) or from the heart rate your machine measures itself, and the calories from the machine. The iPhone then saves the workout to Apple Health. Training outdoors without a machine needs the Apple Watch.</p>
+    </details>
+    <details>
+      <summary>Can I play along without a fitness machine?</summary>
+
+      <p>Yes, with an Apple Watch. Choose a sport on the watch or in the Workout tab under &ldquo;Without a machine&rdquo;: Running, Walking, Hiking or Cycling. The watch records the workout and saves it to Apple Health. The island follows along live, on the watch and, while Cardio Isles is open on the iPhone, there as well.</p>
+    </details>
+    <details>
+      <summary>Why does the watch ask for my location?</summary>
+
+      <p>Outdoors the watch measures the distance by GPS and saves the route with the workout to Apple Health, so that the Fitness app can show it on the map. Cardio Isles itself stores no locations, shows no map and sends nothing. If you decline, the watch estimates the distance from your movement. For cycling the distance may then be missing. You can change access in Settings &gt; Privacy &amp; Security &gt; Location Services &gt; Cardio Isles.</p>
+    </details>
+    <details>
+      <summary>Do workouts from other apps count?</summary>
+
+      <p>Yes, if you switch it on: Settings (gear icon on the Workout tab) &gt; Apple Health. Cardio Isles then takes over runs, walks, hikes, rides and rowing, elliptical and stair workouts from Apple Health, from the day you switch it on. The app only reads and changes nothing in Apple Health. It never counts its own workouts twice.</p>
+    </details>
+    <details>
+      <summary>Why was my short workout not saved?</summary>
+
+      <p>A start that lasts less than a minute does not count as a workout and is not saved, neither in the app nor in Apple Health. This applies on a fitness machine and outdoors, so that an accidental start changes nothing.</p>
+    </details>
+    <details>
+      <summary>Can I add a workout afterwards?</summary>
+
+      <p>Yes, workouts can be added by hand. If you wish, the iPhone also writes a workout added by hand to Apple Health.</p>
+    </details>
+    <details>
+      <summary>How do I change the language?</summary>
+
+      <p>Cardio Isles is available in English, German, French, Spanish, Italian, Portuguese, Greek, Russian and Chinese (Simplified and Traditional). Choose the language in the iOS Settings under Apps &gt; Cardio Isles &gt; Language.</p>
+    </details>
+    <details>
+      <summary>How do I delete my data?</summary>
+
+      <ul>
+        <li>Workouts written to Apple Health: delete them in the Health app.</li>
+        <li>Everything else (workout history, game progress, settings): delete the app on the iPhone. This removes all its data from the iPhone and the watch.</li>
+      </ul>
+    </details>
+
+    <h2>Not a Medical Device</h2>
+    <p>Cardio Isles is not a medical device. Heart rate, heart rate zones, notices about a high heart rate and calories are meant for training and are no substitute for medical advice. Heart rate comes from your Apple Watch, a heart rate strap or your fitness machine and can be off. Calories are estimates. If you feel unwell or have any complaints, stop the workout and seek medical advice.</p>
+
+    <h2>Privacy &amp; Data</h2>
+    <p>Cardio Isles has no accounts and no analytics. The app itself opens no network connections; the only exception is the purchase through Apple&rsquo;s App Store. It reads your fitness machine over Bluetooth and never sends anything to it. Outdoors the Apple Watch uses your location for distance and route; the route is saved with the workout in your Apple Health and nowhere else. Read the full <a href="privacy.html#en">Privacy Policy</a>.</p>
+
+    <h2>System Requirements</h2>
+    <ul>
+      <li>iPhone with iOS 18 or later</li>
+      <li>Apple Watch with watchOS 11 or later: optional on a fitness machine (heart rate and active calories), required for training outdoors without a machine</li>
+      <li>A fitness machine that sends its values over Bluetooth using one of the protocols listed above, or an Apple Watch for training outdoors</li>
+    </ul>
+
+    <h2>Still need help?</h2>
+    <p>Send an e-mail to <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>. Screenshots and the diagnostic report help us answer faster.</p>
+
+    <div class="footer">
+      <strong>Cardio Isles</strong> &middot; Anastasios Panagou, Switzerland<br>
+      <a href="mailto:hello@tekneio.com">hello@tekneio.com</a> &middot;
+      <a href="./">Cardio Isles</a> &middot;
+      <a href="privacy.html#en">Privacy Policy</a> &middot;
+      <a href="legal.html#en">Legal Notice</a>
+    </div>
+
+  </div><!-- /lang-en -->
+
+  <div id="lang-de" class="section">
+    <div class="app-header">
+      <div class="app-icon"><img src="icon.png" alt="Cardio Isles"></div>
+      <div class="app-title">
+        <h1>Cardio Isles</h1>
+        <p>Hilfe &amp; FAQ</p>
+      </div>
+    </div>
+
+    <div class="contact-card">
+      <p style="margin-bottom:6px; color:var(--secondary); font-size:14px;">Fragen, Probleme, Ideen?</p>
+      <span class="email"><a href="mailto:hello@tekneio.com?subject=Cardio%20Isles%20Support">hello@tekneio.com</a></span>
+      <p style="margin:8px 0 0; font-size:13px; color:var(--secondary);">Bitte iPhone- und Uhrenmodell und das Fitnessgerät (Marke, Modell, Konsole) angeben. Funktioniert ein Gerät nicht, bitte die Diagnose aus den Gerätedetails mitschicken.</p>
+    </div>
+
+    <h2>Häufige Fragen</h2>
+
+    <details>
+      <summary>Was ist gratis, und was kostet die App?</summary>
+
+      <p>Der Download ist gratis. Gratis ist auch die erste Insel, höchstens sieben Tage lang ab Ihrem ersten Training. Danach schaltet ein einmaliger Kauf alle Inseln frei, ohne Abo. Den Preis für Ihr Land zeigt die App vor dem Kauf. Ohne Kauf läuft Ihr Training weiter, nur die Figur wartet auf der ersten Insel.</p>
+    </details>
+    <details>
+      <summary>Wie stelle ich meinen Kauf wieder her?</summary>
+
+      <p>In den Einstellungen (Zahnrad im Tab Training) auf «Kauf wiederherstellen» tippen. Der Kauf gehört zu Ihrem Apple-Konto. Rückerstattungen bearbeitet Apple unter <a href="https://reportaproblem.apple.com" target="_blank" rel="noopener">reportaproblem.apple.com</a>.</p>
+    </details>
+    <details>
+      <summary>Welche Geräte funktionieren, und wo steht die Liste?</summary>
+
+      <p>Cardio Isles ist für Crosstrainer, Bikes, Laufbänder, Rudergeräte und Stepper gemacht. Die App liest diese Bluetooth-Protokolle: FTMS (der Standard für Fitnessgeräte), Cycling Power, Speed/Cadence-Sensoren, Concept2 PM5 und Life Fitness Track Connect.</p>
+      <p>Entwickelt und im Training erprobt ist die App am Life Fitness E1 mit Konsole Track Connect. Die übrigen Protokolle sind nach dem veröffentlichten Standard oder dem Protokoll des Herstellers umgesetzt.</p>
+      <p>In der App steht eine Liste mit 240 Modellen. Für jedes sehen Sie, ob und wie es sich verbindet. Sie finden sie in den Einstellungen (Zahnrad im Tab Training) unter «Unterstützte Geräte». Fehlt Ihr Gerät, schreiben Sie uns an hello@tekneio.com.</p>
+    </details>
+    <details>
+      <summary>Mein Gerät wird nicht gefunden</summary>
+
+      <ol>
+        <li>Gerät einschalten und kurz bewegen.</li>
+        <li>Die App des Herstellers schliessen. Viele Geräte lassen nur eine Verbindung gleichzeitig zu.</li>
+        <li>Mit dem iPhone nah an das Gerät herangehen.</li>
+        <li>In der App unter «Andere Bluetooth-Geräte» nachsehen.</li>
+      </ol>
+    </details>
+    <details>
+      <summary>Das Gerät verbindet, aber es kommen keine Werte, oder die App meldet «Gerät nicht lesbar»</summary>
+
+      <p>Zeichnen Sie in den Gerätedetails unter «Diagnose» eine Minute Training auf, tragen Sie ein, was das Gerät selbst anzeigt, und teilen Sie die Diagnose, zum Beispiel per E-Mail an <a href="mailto:hello@tekneio.com?subject=Cardio%20Isles%20Diagnose">hello@tekneio.com</a>. Sie enthält Gerätename, Hersteller, Modell und Firmware, die Bluetooth-Dienste und die Funkkennung des Geräts, seine Datenpakete in hexadezimaler Form mit den Werten, die die App daraus liest (bei einer Aufzeichnung bis zu 60 Sekunden), Fehlermeldungen der Verbindung, die Version der App und von iOS, Ihr iPhone-Modell und Ihre Angabe zur Anzeige des Geräts. Die Datenpakete können Trainingswerte wie Tempo und Leistung enthalten und, falls das Gerät ihn weitergibt, den Puls. Sie sehen die Diagnose, bevor Sie sie teilen. Sie verlässt Ihr iPhone nur, wenn Sie sie teilen, und nur dorthin, wohin Sie sie teilen.</p>
+    </details>
+    <details>
+      <summary>Mein Gerät läuft nicht. Können Sie es ergänzen?</summary>
+
+      <p>Oft ja, und Sie können dabei helfen. So melden Sie ein Gerät:</p>
+      <ol>
+        <li>Wählen Sie das Gerät in der App, auch wenn es unter «Andere Bluetooth-Geräte» steht.</li>
+        <li>Zeichnen Sie in den Gerätedetails unter «Diagnose» eine Minute Training auf und tragen Sie ein, was das Gerät selbst anzeigt.</li>
+        <li>Teilen Sie die Diagnose per E-Mail an <a href="mailto:hello@tekneio.com?subject=Cardio%20Isles%20Diagnose">hello@tekneio.com</a>.</li>
+      </ol>
+      <p>Wir sehen uns jede Meldung an und bauen das Gerät nach Möglichkeit in ein Update ein. Das geht nicht bei jedem Gerät: Manche senden ihre Werte erst, wenn die App des Herstellers es ihnen sagt, und Cardio Isles liest nur. Erscheint Ihr Gerät in der App gar nicht, schreiben Sie uns Marke und Modell.</p>
+    </details>
+    <details>
+      <summary>Sie haben mir eine Profil-Datei geschickt. Was mache ich damit?</summary>
+
+      <p>Öffnen Sie die Datei (Endung .cardioprofile) auf dem iPhone mit Cardio Isles, zum Beispiel aus der E-Mail über «Teilen», oder importieren Sie sie in den Einstellungen unter «Geräteprofile». Ein neues Profil ist zuerst zur Probe: Verbinden Sie das Gerät, vergleichen Sie in den Gerätedetails die Werte mit der Anzeige am Gerät und tippen Sie auf «Werte stimmen». Erst danach zählen die Werte für ein Training. Stimmen sie nicht, schreiben Sie uns.</p>
+    </details>
+    <details>
+      <summary>Mein Crosstrainer wird als Bike erkannt</summary>
+
+      <p>In den Gerätedetails die Geräteart umstellen.</p>
+    </details>
+    <details>
+      <summary>Warum funktioniert mein Peloton oder mein iFit-Gerät nicht?</summary>
+
+      <p>Geräte, die ihre Werte nur an die App des Herstellers geben oder nur auf Befehl senden, kann Cardio Isles nicht lesen. Dazu gehören zum Beispiel Peloton, iFit-Geräte von NordicTrack und ProForm und viele günstige Konsolen ohne FTMS. Cardio Isles liest nur und schickt einem Gerät nie etwas, also auch keine solchen Befehle.</p>
+      <p>Ein Training können Sie trotzdem von Hand nachtragen.</p>
+    </details>
+    <details>
+      <summary>Steuert die App mein Gerät?</summary>
+
+      <p>Nein, nie. Cardio Isles liest nur die Werte, die das Gerät sendet. Die App verstellt weder Widerstand noch Tempo oder Steigung und schickt dem Gerät nie etwas.</p>
+    </details>
+    <details>
+      <summary>Die Uhr startet nicht oder liefert keinen Puls</summary>
+
+      <ul>
+        <li>Prüfen, ob die Uhr-App von Cardio Isles auf der Apple Watch installiert ist.</li>
+        <li>Prüfen, ob der Zugriff auf Apple Health für Cardio Isles erlaubt ist.</li>
+        <li>Steht oben «Uhr: kein Puls», ist die Uhr verbunden, misst aber gerade nichts. Sitz der Uhr und Armband prüfen.</li>
+        <li>Steht oben «Uhr nicht erreichbar», fehlt die Verbindung zwischen Uhr und iPhone. Das iPhone in der Nähe lassen, Bluetooth muss an beiden eingeschaltet sein.</li>
+      </ul>
+      <p>Nach dem Start kann der erste Pulswert einige Sekunden brauchen. Sobald die Uhr wieder Puls liefert, verschwindet die Meldung von selbst.</p>
+    </details>
+    <details>
+      <summary>Wie zeige ich die Insel am Fernseher oder im Querformat?</summary>
+
+      <p>Am Fernseher per AirPlay:</p>
+      <ol>
+        <li>Kontrollzentrum öffnen: oben rechts nach unten wischen.</li>
+        <li>«Bildschirmsynchronisierung» antippen und den Fernseher wählen.</li>
+      </ol>
+      <p>Oder das iPhone mit einem HDMI-Adapter an den Fernseher anschliessen. Die App bleibt dabei offen, ein laufendes Training geht weiter. Der Fernseher zeigt die Insel gross im Querformat, Pause und Beenden bleiben am iPhone. Im Tab Training zeigt das Fernseher-Symbol oben rechts, ob ein Fernseher verbunden ist.</p>
+      <p>Ohne Fernseher: Halten Sie das iPhone während eines Trainings quer, zeigt es dasselbe Bild. Dreht es nicht, ist im Kontrollzentrum die Ausrichtungssperre eingeschaltet. Ausserhalb eines Trainings bleibt die App hochkant.</p>
+    </details>
+    <details>
+      <summary>Kann ich ohne Apple Watch trainieren?</summary>
+
+      <p>Ja, am Fitnessgerät. Ohne Uhr nimmt die App den Puls eines Bluetooth-Pulsgurts (Einstellungen &gt; Pulsgurt) oder den Puls, den Ihr Gerät selbst misst, und die Kalorien des Geräts. Das Training speichert dann das iPhone in Apple Health. Für das Training ohne Gerät draussen braucht es die Apple Watch.</p>
+    </details>
+    <details>
+      <summary>Kann ich ohne Fitnessgerät mitspielen?</summary>
+
+      <p>Ja, mit einer Apple Watch. Wählen Sie auf der Uhr oder im Tab Training unter «Ohne Gerät» eine Sportart: Laufen, Gehen, Wandern oder Radfahren. Die Uhr zeichnet das Training auf und speichert es in Apple Health. Die Insel läuft live mit, auf der Uhr und, solange Cardio Isles am iPhone geöffnet ist, auch dort.</p>
+    </details>
+    <details>
+      <summary>Warum fragt die Uhr nach meinem Standort?</summary>
+
+      <p>Draussen misst die Uhr die Strecke per GPS und speichert die Route mit dem Training in Apple Health, damit die App «Fitness» sie auf der Karte zeigt. Cardio Isles selbst speichert keine Standorte, zeigt keine Karte und sendet nichts. Lehnen Sie ab, schätzt die Uhr die Strecke aus Ihren Bewegungen. Beim Radfahren kann die Strecke dann fehlen. Die Freigabe ändern Sie unter Einstellungen &gt; Datenschutz &amp; Sicherheit &gt; Ortungsdienste &gt; Cardio Isles.</p>
+    </details>
+    <details>
+      <summary>Zählen Trainings aus anderen Apps?</summary>
+
+      <p>Ja, wenn Sie es einschalten: Einstellungen (Zahnrad im Tab Training) &gt; Apple Health. Dann übernimmt Cardio Isles Läufe, Spaziergänge, Wanderungen, Radfahrten sowie Ruder-, Crosstrainer- und Treppentrainings aus Apple Health, ab dem Tag des Einschaltens. Die App liest dabei nur und ändert nichts in Apple Health. Eigene Trainings zählt sie nie doppelt.</p>
+    </details>
+    <details>
+      <summary>Warum wurde mein kurzes Training nicht gespeichert?</summary>
+
+      <p>Ein Start, der kürzer als eine Minute dauert, zählt nicht als Training und wird nicht gespeichert, weder in der App noch in Apple Health. Das gilt am Fitnessgerät und draussen, damit ein versehentlicher Start nichts verändert.</p>
+    </details>
+    <details>
+      <summary>Kann ich ein Training nachtragen?</summary>
+
+      <p>Ja, Trainings lassen sich von Hand nachtragen. Auf Wunsch schreibt das iPhone ein nachgetragenes Training ebenfalls in Apple Health.</p>
+    </details>
+    <details>
+      <summary>Wie ändere ich die Sprache?</summary>
+
+      <p>Cardio Isles gibt es auf Deutsch, Englisch, Französisch, Spanisch, Italienisch, Portugiesisch, Griechisch, Russisch und Chinesisch (vereinfacht und traditionell). Die Sprache wählen Sie in den iOS-Einstellungen unter Apps &gt; Cardio Isles &gt; Sprache.</p>
+    </details>
+    <details>
+      <summary>Wie lösche ich meine Daten?</summary>
+
+      <ul>
+        <li>In Apple Health geschriebene Trainings: in der Health-App löschen.</li>
+        <li>Alles andere (Trainingsverlauf, Spielstand, Einstellungen): die App auf dem iPhone löschen. Das entfernt alle ihre Daten von iPhone und Uhr.</li>
+      </ul>
+    </details>
+
+    <h2>Kein Medizinprodukt</h2>
+    <p>Cardio Isles ist kein Medizinprodukt. Puls, Pulszonen, Hinweise bei hohem Puls und Kalorien sind fürs Training gedacht und ersetzen keine ärztliche Abklärung. Der Puls stammt von der Apple Watch, einem Pulsgurt oder Ihrem Fitnessgerät und kann abweichen. Kalorien sind Schätzwerte. Bei Beschwerden brechen Sie das Training ab und holen ärztlichen Rat ein.</p>
+
+    <h2>Datenschutz &amp; Daten</h2>
+    <p>Cardio Isles kennt keine Konten und keine Analyse. Die App selbst baut keine Netzwerkverbindungen auf; einzige Ausnahme ist der Kauf über den App Store von Apple. Die App liest Ihr Fitnessgerät per Bluetooth und schickt ihm nie etwas. Draussen nutzt die Apple Watch Ihren Standort für Strecke und Route; die Route liegt mit dem Training in Ihrem Apple Health und nirgends sonst. Die vollständige <a href="privacy.html#de">Datenschutzerklärung</a>.</p>
+
+    <h2>Systemvoraussetzungen</h2>
+    <ul>
+      <li>iPhone mit iOS 18 oder neuer</li>
+      <li>Apple Watch mit watchOS 11 oder neuer: am Fitnessgerät freiwillig (Puls und aktive Kalorien), für das Training ohne Gerät draussen nötig</li>
+      <li>Ein Fitnessgerät, das seine Werte per Bluetooth in einem der oben genannten Protokolle sendet, oder für das Training draussen eine Apple Watch</li>
+    </ul>
+
+    <h2>Noch Fragen?</h2>
+    <p>Schreiben Sie an <a href="mailto:hello@tekneio.com">hello@tekneio.com</a>. Screenshots und die Diagnose beschleunigen die Antwort.</p>
+
+    <div class="footer">
+      <strong>Cardio Isles</strong> &middot; Anastasios Panagou, Schweiz<br>
+      <a href="mailto:hello@tekneio.com">hello@tekneio.com</a> &middot;
+      <a href="de/">Cardio Isles</a> &middot;
+      <a href="privacy.html#de">Datenschutzerklärung</a> &middot;
+      <a href="legal.html#de">Rechtliche Hinweise</a>
+    </div>
+
+  </div><!-- /lang-de -->
+
+</div><!-- /container -->
+
+<script>
+  // Sprache: der Anker (#de, #en) geht vor, sonst die Browsersprache, sonst Englisch.
+  function showLang(lang) {
+    document.querySelectorAll('.section').forEach(s => s.classList.remove('visible'));
+    document.getElementById('lang-' + lang).classList.add('visible');
+    document.querySelectorAll('.lang-switch a').forEach(a => a.classList.toggle('active', a.getAttribute('href') === '#' + lang));
+    document.documentElement.lang = lang;
+  }
+  function pickLang() {
+    const h = location.hash.slice(1);
+    const de = h === 'de' || (h !== 'en' && (navigator.language || '').toLowerCase().startsWith('de'));
+    showLang(de ? 'de' : 'en');
+  }
+  document.addEventListener('DOMContentLoaded', pickLang);
+  window.addEventListener('hashchange', pickLang);
+</script>
+</body>
+</html>
